@@ -35,7 +35,6 @@ export type SetQueryStates = (
 ) => Promise<URLSearchParams>;
 
 interface UseHomeBootstrapResult {
-  bootstrapState: HomeStoreBootstrapPayload;
   setQueryStates: SetQueryStates;
 }
 
@@ -116,7 +115,6 @@ export function useHomeBootstrap(): UseHomeBootstrapResult {
   }, [bootstrapState, hasUrlState]);
 
   return {
-    bootstrapState,
     setQueryStates,
   };
 }
